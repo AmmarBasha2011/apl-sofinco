@@ -1,20 +1,20 @@
 {
-  "name": "sofinco",
-  "package": "sofinco",
-  "version": "1.0.0",
-  "title": "مكتبة sofinco — مكتبة sofinco للغة APL للغة APL",
-  "description": "مكتبة sofinco للغة APL. كلمات عربية للغة APL تلف حزمة sofinco.",
-  "entry": "sofinco_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sofinco"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sofinco"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sofinco"
+ "name": "sofinco",
+ "package": "sofinco",
+ "version": "1.0.0",
+ "title": "مكتبة sofinco للغة APL",
+ "description": "مكتبة sofinco للغة APL. كلمات عربية للغة APL تلف حزمة sofinco.",
+ "entry": "sofinco_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sofinco"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sofinco"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sofinco"
 }
