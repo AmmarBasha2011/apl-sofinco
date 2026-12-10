@@ -3,7 +3,7 @@
  "package": "sofinco",
  "version": "1.0.0",
  "title": "مكتبة sofinco للغة APL",
- "description": "مكتبة sofinco للغة APL. كلمات عربية للغة APL تلف حزمة sofinco.",
+ "description": "لغة برمجة محلية فوق بايثون بأسماء عربية: الصياغة والتحليل.",
  "entry": "sofinco_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
